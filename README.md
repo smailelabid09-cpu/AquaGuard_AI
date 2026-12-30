@@ -1,63 +1,74 @@
 # 🌊 AquaGuard AI
-### AI-Based Water Quality Monitoring and Anomaly Detection
+### Plateforme intelligente de surveillance de la qualité de l'eau et de détection des anomalies
 
-**An intelligent platform for monitoring water quality, detecting anomalies, and generating environmental alerts.**
+**AquaGuard AI** est un projet basé sur l'intelligence artificielle visant à surveiller la qualité de l'eau, analyser les paramètres physico-chimiques, détecter les anomalies et générer des alertes environnementales.
 
 ---
 
-## 📌 Project Overview
+## 📌 1. Présentation du projet
 
-AquaGuard AI is an artificial intelligence project designed to analyze water quality data, identify abnormal variations in environmental parameters, and support water quality monitoring through data analysis and machine learning.
+La surveillance de la qualité de l'eau constitue un enjeu majeur pour la protection de l'environnement et la santé publique.
 
-The project combines data processing, exploratory data analysis, machine learning, and interactive visualization to provide useful insights into water quality.
+Le projet **AquaGuard AI** propose une plateforme intelligente permettant d'exploiter les données relatives à la qualité de l'eau grâce aux techniques d'analyse de données et d'apprentissage automatique (Machine Learning).
 
-## 🎯 Objectives
+La plateforme permet d'analyser les mesures disponibles, d'identifier les comportements anormaux et de faciliter l'interprétation des résultats à travers un tableau de bord interactif.
 
-- Monitor water quality parameters.
-- Analyze variations in water quality.
-- Classify water quality using machine learning.
-- Detect abnormal measurements and events.
-- Generate environmental alerts.
-- Visualize water quality indicators and anomalies.
+## 🎯 2. Objectifs du projet
 
-## 🚀 Main Features
+Les principaux objectifs d'AquaGuard AI sont :
 
-### 1. Water Quality Monitoring
-Analysis and visualization of water quality measurements.
+- Surveiller les paramètres de qualité de l'eau.
+- Analyser les variations des indicateurs environnementaux.
+- Classifier les données relatives à la qualité de l'eau.
+- Détecter automatiquement les anomalies à l'aide de l'intelligence artificielle.
+- Identifier les événements inhabituels.
+- Générer des alertes environnementales.
+- Présenter les résultats à travers des visualisations interactives.
 
-### 2. AI-Based Anomaly Detection
-Identification of unusual patterns and abnormal observations using machine learning.
+## 🚀 3. Fonctionnalités principales
 
-### 3. Water Quality Classification
-Classification and analysis of water quality based on the available dataset.
+### 3.1. Surveillance de la qualité de l'eau
+Analyse et visualisation des mesures disponibles afin de suivre l'évolution des paramètres de qualité de l'eau.
 
-### 4. Turbidity Analysis
-Monitoring and analysis of turbidity variations.
+### 3.2. Détection des anomalies par intelligence artificielle
+Utilisation de techniques de Machine Learning pour identifier les observations présentant des comportements inhabituels.
 
-### 5. Environmental Alerts
-Generation of alerts based on detected anomalies and environmental events.
+### 3.3. Classification de la qualité de l'eau
+Analyse et classification des observations à partir des données disponibles.
 
-### 6. Interactive Dashboard
-Visualization of data and analytical results through a Streamlit application.
+### 3.4. Analyse de la turbidité
+Étude des variations de la turbidité et de leur évolution dans les données collectées.
 
-## 🧠 Technologies Used
+### 3.5. Analyse des événements environnementaux
+Examen des événements susceptibles d'être associés à des variations inhabituelles de la qualité de l'eau.
 
-- Python
-- Streamlit
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Plotly
-- Joblib
+### 3.6. Génération des alertes environnementales
+Production d'alertes à partir des résultats de l'analyse et de la détection des anomalies.
 
-## 📁 Project Structure
+### 3.7. Tableau de bord interactif
+Visualisation des indicateurs, des résultats d'analyse et des anomalies à travers une application web développée avec Streamlit.
+
+## 🧠 4. Technologies et outils utilisés
+
+| Technologie | Utilisation |
+|---|---|
+| Python | Développement et traitement des données |
+| Streamlit | Création du tableau de bord interactif |
+| Pandas | Manipulation des données |
+| NumPy | Calcul numérique |
+| Scikit-learn | Apprentissage automatique |
+| Matplotlib | Visualisation graphique |
+| Seaborn | Analyse et visualisation statistique |
+| Plotly | Graphiques interactifs |
+| Joblib | Sauvegarde et chargement des modèles |
+
+## 📁 5. Architecture du projet
 
 ```text
 AquaGuard_AI/
 │
 ├── app.py
+│
 ├── analyze_classification.py
 ├── analyze_event.py
 ├── analyze_turbidity.py
@@ -89,82 +100,83 @@ AquaGuard_AI/
 └── .gitignore
 ```
 
-## ⚙️ Installation and Setup
+## ⚙️ 6. Installation et exécution
 
-### 1. Clone the repository
+### Étape 1 : Cloner le dépôt GitHub
 
 ```bash
 git clone https://github.com/smailelabid09-cpu/AquaGuard_AI.git
 cd AquaGuard_AI
 ```
 
-### 2. Create a virtual environment
+### Étape 2 : Créer un environnement virtuel
 
 ```bash
 python -m venv venv
 ```
 
-### 3. Activate the environment
+### Étape 3 : Activer l'environnement virtuel
 
-Windows:
+Sous Windows :
 
 ```bash
 venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+### Étape 4 : Installer les dépendances
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Run the Streamlit application
+### Étape 5 : Lancer l'application
 
 ```bash
 streamlit run app.py
 ```
 
-## 🌐 Online Application
+## 🌐 7. Déploiement en ligne
 
-The application is deployed using Streamlit Community Cloud.
+L'application AquaGuard AI est hébergée sur **Streamlit Community Cloud**.
 
-**Live Demo:** [Insert your Streamlit application URL here]
+**Lien de l'application :** [Accéder à AquaGuard AI](INSERER_ICI_LE_LIEN_STREAMLIT)
 
-## 📊 Project Components
+**Dépôt GitHub :** [Consulter le code source](https://github.com/smailelabid09-cpu/AquaGuard_AI)
 
-| Component | Python File |
+## 📊 8. Organisation des modules
+
+| Module | Fichier Python |
 |---|---|
-| Data preparation | prepare_dataset.py |
-| Exploratory data analysis | eda_analysis.py |
-| Water quality classification | quality_classification.py |
-| Anomaly detection | train_anomaly_model.py |
-| Turbidity analysis | analyze_turbidity.py |
-| Event analysis | analyze_event.py |
-| Environmental alerts | generate_alerts.py |
-| Interactive dashboard | app.py |
+| Préparation des données | `prepare_dataset.py` |
+| Analyse exploratoire | `eda_analysis.py` |
+| Classification | `quality_classification.py` |
+| Détection des anomalies | `train_anomaly_model.py` |
+| Analyse de la turbidité | `analyze_turbidity.py` |
+| Analyse des événements | `analyze_event.py` |
+| Génération des alertes | `generate_alerts.py` |
+| Application interactive | `app.py` |
 
-## 🔍 Expected Benefits
+## 🔮 9. Perspectives d'amélioration
 
-- Better understanding of water quality variations.
-- Early identification of abnormal measurements.
-- Support for environmental monitoring.
-- Improved visualization of water quality data.
-- Assistance in identifying potential environmental risks.
+Plusieurs améliorations peuvent être envisagées :
 
-## 🛠️ Future Improvements
+- Intégration de capteurs pour la collecte des données en temps réel.
+- Amélioration des performances des modèles de Machine Learning.
+- Développement de nouvelles méthodes de prédiction.
+- Intégration d'une cartographie interactive des stations de surveillance.
+- Mise en place d'un système de notification automatique.
+- Extension de la plateforme à de nouvelles sources de données environnementales.
 
-- Integration of real-time sensor data.
-- Improved machine learning models.
-- More advanced prediction capabilities.
-- Interactive geographical monitoring.
-- Automated notification system.
+## 👨‍💻 10. Auteur et projet
 
-## 👨‍💻 Author
+**Nom du projet :** AquaGuard AI
 
-**Project:** AquaGuard AI
+**Domaine :** Intelligence artificielle et surveillance environnementale.
 
-**GitHub:** [smailelabid09-cpu](https://github.com/smailelabid09-cpu)
+**Développeur :** Smail El Abidi
+
+**GitHub :** [smailelabid09-cpu](https://github.com/smailelabid09-cpu)
 
 ---
 
-*AI for smarter water quality monitoring and environmental protection.* 🌍💧
+*🌍 AquaGuard AI – L'intelligence artificielle au service de la surveillance et de la protection de la qualité de l'eau.* 💧
